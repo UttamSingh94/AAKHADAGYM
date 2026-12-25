@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aakhada Gym">
+  <rect width="64" height="64" rx="10" fill="#090909"/>
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="none" stroke="#E50914" stroke-width="2.5"/>
+  <!-- Stylized geometric A / barbell crest -->
+  <path d="M32 13L15 51h8.2l3.3-8h11l3.3 8H49L32 13zm-2.8 23l2.8-7.4L34.8 36h-5.6z" fill="#FFFFFF"/>
+  <!-- Accent crossbar -->
+  <rect x="19" y="37" width="26" height="4" rx="1" fill="#E50914"/>
+</svg>

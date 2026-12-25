@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update with your deployed GitHub Pages URL before submitting to search engines
+Sitemap: https://USERNAME.github.io/REPOSITORY-NAME/sitemap.xml
